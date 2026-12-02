@@ -6,4 +6,4 @@ black==26.10.1
 coverage==7.17.3
 pre-commit==4.7.0
 PyYAML==6.0.3
-coloraide==8.16
+coloraide==8.17
