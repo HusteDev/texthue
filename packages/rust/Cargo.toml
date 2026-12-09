@@ -11,7 +11,7 @@ wasm-bindgen = ["dep:wasm-bindgen"]
 
 [dependencies]
 wasm-bindgen = { version = "=0.2.130", optional = true }
-sha2 = "=0.11.1"
+sha2 = "=0.11.3"
 unicode-normalization = "=0.1.26"
 
 [dev-dependencies]
