@@ -6,4 +6,4 @@ environment:
   sdk: '>=3.5.0 <4.0.0'
 dependencies:
   crypto: 3.0.8
-  unorm_dart: 0.3.3
+  unorm_dart: 0.3.4
