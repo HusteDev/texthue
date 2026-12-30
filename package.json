@@ -35,7 +35,7 @@
     "culori": "4.0.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "license": "MIT AND W3C-20150513"
 }
